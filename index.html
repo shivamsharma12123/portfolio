@@ -5,14 +5,90 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shivam Sharma | Portfolio</title>
   <style>
-    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f5f5f5; color: #333; }
-    header { background: #222; color: white; padding: 20px; text-align: center; }
-    section { padding: 40px; max-width: 900px; margin: auto; }
-    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
-    .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
-    footer { text-align: center; padding: 20px; background: #222; color: white; }
-    a { color: #ff9800; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .skill {
+      background: #ddd;
+      padding: 8px 12px;
+      border-radius: 20px;
+    }
+    form {
+      display: grid;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      width: 100%;
+    }
+    button {
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #222;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #555;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: white;
+    }
+    footer a {
+      color: #ff9800;
+      margin: 0 10px;
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
@@ -21,31 +97,65 @@
     <p>Aspiring MERN Stack Developer</p>
   </header>
 
-  <section>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
     <h2>About Me</h2>
     <p>I am an enthusiastic MERN stack developer, passionate about creating responsive and scalable web applications.</p>
   </section>
 
-  <section>
+  <section id="projects">
     <h2>Projects</h2>
     <div class="projects">
       <div class="card">
         <h3>Blog App</h3>
-        <p>Full-stack app with authentication and CRUD posts.</p>
+        <p>Frontend app with add/delete posts functionality.</p>
       </div>
       <div class="card">
         <h3>E-commerce Frontend</h3>
-        <p>Shopping cart, product listing, checkout.</p>
+        <p>Product listing with cart option.</p>
       </div>
       <div class="card">
         <h3>Student Management System</h3>
-        <p>CRUD operations with MySQL database.</p>
+        <p>CRUD operations (Add, Edit, Delete students).</p>
       </div>
     </div>
   </section>
 
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">React</span>
+      <span class="skill">Node.js</span>
+      <span class="skill">MongoDB</span>
+      <span class="skill">MySQL</span>
+      <span class="skill">Git & GitHub</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
   <footer>
-    <p>Connect with me: <a href="mailto:shivamsh4321@gmail.com">shivamsh4321@gmail.com</a></p>
+    <p>Connect with me:</p>
+    <a href="mailto:shivamsh4321@gmail.com">Email</a> |
+    <a href="https://github.com/shivamsharma12123" target="_blank">GitHub</a> |
+    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
   </footer>
 </body>
 </html>
